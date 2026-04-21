@@ -1,0 +1,17 @@
+# Core
+python-dotenv==1.0.1
+requests==2.32.3
+pandas==2.2.2
+
+# GTFS 7z extraction
+# py7zr==0.21.1
+
+# Geo (install when needed for DeSO spatial join)
+# geopandas==0.14.4
+# shapely==2.0.4
+
+# SQL Server
+pyodbc==5.1.0
+
+# Dev / testing
+pytest==8.2.2
